@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Try the TrueMed prototype: fake medicine checker demo</title>
+<meta name="description" content="Try the TrueMed phone app on invented demo data. Scan a real or fake medicine strip, read the result in Hindi or Kannada, and search the alert list." />
+<link rel="canonical" href="https://truemed-case-study.vercel.app/prototype.html" />
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="TrueMed case study" />
+<meta property="og:title" content="Try the TrueMed prototype: fake medicine checker demo" />
+<meta property="og:description" content="Try the TrueMed phone app on invented demo data. Scan a real or fake medicine strip, read the result in Hindi or Kannada, and search the alert list." />
+<meta property="og:url" content="https://truemed-case-study.vercel.app/prototype.html" />
+<meta name="twitter:card" content="summary" />
+<link rel="icon" type="image/svg+xml" href="./truemed-icon.svg" />
+<script>/* Android draws Nunito thinner than iPhone draws SF Pro Rounded, so only Android gets heavier heading weights. Set before first paint. */if(/Android/i.test(navigator.userAgent))document.documentElement.classList.add("android")</script>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&family=Geist+Mono:wght@500&family=Nunito:wght@400..1000&display=swap" rel="stylesheet" />
+</head>
+<body class="pp">
+<canvas class="shader" id="shader" aria-hidden="true"></canvas>
+<header class="nav float" id="nav">
+  <div class="nav-in">
+    <a class="logo" href="./index.html" aria-label="TrueMed, back to the case study">
+      <svg viewBox="0 0 128 128" aria-hidden="true"><g transform="rotate(42 64 64)"><path d="M38 64V36a26 26 0 0 1 52 0v28z" fill="#047857"/><path d="M38 64v28a26 26 0 0 0 52 0V64z" fill="#0F171A"/></g><path d="M66 43.5l8.5 8.5L92 34.5" stroke="#fff" stroke-width="8.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg>
+      <span>TrueMed</span>
+    </a>
+    <a class="btn ghost sm" href="./index.html#case-study"><span class="cta-long">Read the case study</span><span class="cta-short">Case study</span></a>
+  </div>
+</header>
+
+<main class="pp-main">
+  <section class="pp-side">
+    <h1 class="h-lg">Try TrueMed</h1>
+    <p class="pp-lede">This is the phone app, working on demo data. Tap around, or start with one of these.</p>
+    <div class="tries" role="group" aria-label="Things to try on the phone">
+      <button type="button" data-do="sample:demo-genuine-amlovia"><span class="ti ok">✓</span><span><b>Scan a real strip</b><em>Real strip</em><small>The concept of a maker-confirmed pack</small></span></button>
+      <button type="button" data-do="sample:demo-spurious-cefaxo"><span class="ti red">×</span><span><b>Scan a fake strip</b><em>Fake strip</em><small>A batch on a fake-medicine alert</small></span></button>
+      <button type="button" data-do="lang:hi"><span class="ti">अ</span><span><b>Read the result in Hindi</b><em>Hindi</em><small>Or Kannada, from the result screen</small></span></button>
+      <button type="button" data-do="tab:registry"><span class="ti">⌕</span><span><b>Search the alert list</b><em>Alert list</em><small>Every invented alert, by month</small></span></button>
+      <button type="button" data-do="reset" class="reset">Start over</button>
+    </div>
+    <button type="button" class="btn dark pp-open" data-open>Try the prototype<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+    <p class="pp-note">Every medicine, batch and result here is invented. The real app checked India's drug alerts from Nov 2024 to Jun 2025.</p>
+  </section>
+  <section class="pp-stage" aria-label="Working TrueMed prototype">
+    <div class="fit" id="fit">
+      <div class="device" id="device">
+        <div class="island" aria-hidden="true"></div>
+        <iframe id="app" src="./app.html" title="TrueMed prototype with demo data" loading="eager"></iframe>
+      </div>
+    </div>
+    <div class="pp-dock" role="group" aria-label="Things to try in the app">
+      <button type="button" class="pp-close" data-close aria-label="Close the prototype"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 4l8 8M12 4l-8 8" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/></svg></button>
+      <div class="dock-row">
+        <button type="button" data-do="sample:demo-genuine-amlovia"><span class="ti ok">✓</span>Real strip</button>
+        <button type="button" data-do="sample:demo-spurious-cefaxo"><span class="ti red">×</span>Fake strip</button>
+        <button type="button" data-do="lang:hi"><span class="ti">अ</span>Hindi</button>
+        <button type="button" data-do="tab:registry"><span class="ti">⌕</span>Alert list</button>
+        <button type="button" data-do="reset" class="d-reset">Start over</button>
+      </div>
+    </div>
+  </section>
+</main>
+<script type="module" src="./src/site/proto-page.ts"></script>
+</body>
+</html>

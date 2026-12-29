@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none">
+  <defs>
+    <clipPath id="tm-capsule-clip">
+      <rect x="38" y="10" width="52" height="108" rx="26" transform="rotate(42 64 64)" />
+    </clipPath>
+  </defs>
+  <g clip-path="url(#tm-capsule-clip)">
+    <!-- Lower-left half: deep surgical slate -->
+    <polygon points="-20,148 148,-20 148,148" fill="#0F171A" />
+    <!-- Upper-right half: clinical emerald -->
+    <polygon points="-20,-20 148,-20 -20,148" fill="#047857" />
+  </g>
+  <!-- Outer capsule group rotated 42deg for crisp seam & specular highlights -->
+  <g transform="rotate(42 64 64)">
+    <!-- Clean diagonal seam perpendicular to capsule axis (no horizontal bar) -->
+    <!-- Upper emerald half -->
+    <path d="M38 64 V36 A26 26 0 0 1 90 36 V64 Z" fill="#047857" />
+    <!-- Lower slate half -->
+    <path d="M38 64 V92 A26 26 0 0 0 90 92 V64 Z" fill="#0F171A" />
+    <!-- Subtle specular highlight arcs matching approved concept -->
+    <path d="M46 58 V36 A18 18 0 0 1 60 19" stroke="#149A74" stroke-width="4" stroke-linecap="round" fill="none" />
+    <path d="M46 70 V92 A18 18 0 0 0 58 108" stroke="#22333B" stroke-width="4" stroke-linecap="round" fill="none" />
+  </g>
+  <!-- Crisp upright white verification checkmark in upper emerald cap -->
+  <path
+    d="M66 43.5 L74.5 52 L92 34.5"
+    stroke="#FFFFFF"
+    stroke-width="8.5"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+    fill="none"
+  />
+</svg>

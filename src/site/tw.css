@@ -1,0 +1,26 @@
+/* Tailwind without its reset, so the hand-written site.css keeps control of the page.
+   Only the theme and utilities are loaded, for the Magic UI components. */
+@layer theme, base, components, utilities;
+@import "tailwindcss/theme.css" layer(theme);
+@import "tailwindcss/utilities.css" layer(utilities);
+@source "./";
+
+@layer base {
+  *, ::before, ::after { border: 0 solid; }
+}
+
+@theme inline {
+  --color-background: rgb(255 255 255 / 0.74);
+  --color-foreground: #0f171a;
+  --color-border: #dfe6e1;
+  --animate-marquee: marquee var(--duration) infinite linear;
+  --animate-marquee-vertical: marquee-vertical var(--duration) linear infinite;
+  @keyframes marquee {
+    from { transform: translateX(0); }
+    to { transform: translateX(calc(-100% - var(--gap))); }
+  }
+  @keyframes marquee-vertical {
+    from { transform: translateY(0); }
+    to { transform: translateY(calc(-100% - var(--gap))); }
+  }
+}

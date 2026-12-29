@@ -1,0 +1,34 @@
+{
+  "name": "truemed-case-study",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "TrueMed case study: landing page, prototype page and the phone app prototype. Static site, all data is invented demo data.",
+  "engines": {
+    "node": ">=20.19"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "clsx": "2.1.1",
+    "gsap": "3.13.0",
+    "lenis": "1.3.4",
+    "motion": "12.43.0",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "tailwind-merge": "3.7.3"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "4.3.5",
+    "@types/react": "19.3.3",
+    "@types/react-dom": "19.3.0",
+    "@vitejs/plugin-react": "4.7.0",
+    "tailwindcss": "4.3.5",
+    "typescript": "5.9.3",
+    "vite": "7.3.8"
+  }
+}
