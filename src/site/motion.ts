@@ -193,8 +193,9 @@ export function initMotion(): () => void {
             .from($$('.lang-ui > div:last-child', f), { autoAlpha: 0, y: 8, filter: 'blur(4px)', duration: 0.6 }, 0.82);
         }
         if (f.querySelector('.reg-ui')) {
-          // Alert list: the search box draws out to its full width; results drop in on their own.
-          tl.from($$('.sbox', f), { clipPath: 'inset(0% 100% 0% 0% round 12px)', duration: 0.7 }, 0.7);
+          // Alert list: the search box draws out to its full width, then its results rise in one by one.
+          tl.from($$('.sbox', f), { clipPath: 'inset(0% 100% 0% 0% round 12px)', duration: 0.7 }, 0.7)
+            .from($$('.reg-rows > div', f), { autoAlpha: 0, y: 18, scale: 0.97, duration: 0.7, stagger: 0.16, ease: SOFT }, 1.1);
         }
 
         const label = f.querySelector('.txt .label');

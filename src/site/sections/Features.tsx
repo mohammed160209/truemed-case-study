@@ -1,29 +1,23 @@
-import { useRef } from 'react';
-import { useInView } from 'motion/react';
-import { AnimatedList } from '@/components/magicui/animated-list';
 import { ScanFlow } from './ScanFlow';
 import { LangCycle } from './LangCycle';
 
 const QR_DOTS: [number, number][] = [[2.5,2.5],[20.5,2.5],[2.5,20.5],[10,1],[13,3],[9,5],[15,6],[11,9],[7,9],[1,10],[5,12],[17,10],[21,11],[13,13],[3,14],[9,15],[19,15],[23,17],[15,18],[11,19],[21,21],[18,22],[13,22]];
 
 const ROWS = [
-  { name: 'Cyclozen', batch: 'CX2402', tone: 'amber', tag: 'Failed test', dim: true },
-  { name: 'Cefaxo 100', batch: 'CX24109', tone: 'amber', tag: 'Failed test' },
   { name: 'Cefaxo 200', batch: 'CX24117', tone: 'red', tag: 'Fake' },
+  { name: 'Cefaxo 100', batch: 'CX24109', tone: 'amber', tag: 'Failed test' },
+  { name: 'Cyclozen', batch: 'CX2402', tone: 'amber', tag: 'Failed test', dim: true },
 ];
 
+/** All rows are laid out from the start; motion.ts only moves and fades them, so the card never changes height. */
 function AlertRows() {
-  const ref = useRef<HTMLDivElement>(null);
-  const seen = useInView(ref, { once: true, margin: '-15% 0px' });
   return (
-    <div ref={ref} className="reg-rows">
-      {seen && (
-        <AnimatedList delay={matchMedia('(max-width:760px)').matches ? 320 : 600} className="gap-0">
-          {ROWS.map((r) => (
-            <div key={r.batch} className={`row${r.dim ? ' dim' : ''}`}><div><b>{r.name}</b><small className="mono">{r.batch}</small></div><span className={`pill ${r.tone}`}>{r.tag}</span></div>
-          ))}
-        </AnimatedList>
-      )}
+    <div className="reg-rows">
+      {ROWS.map((r) => (
+        <div key={r.batch}>
+          <div className={`row${r.dim ? ' dim' : ''}`}><div><b>{r.name}</b><small className="mono">{r.batch}</small></div><span className={`pill ${r.tone}`}>{r.tag}</span></div>
+        </div>
+      ))}
     </div>
   );
 }
