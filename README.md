@@ -49,9 +49,3 @@ The pages link to each other with relative paths, so the site works at the root 
 - `src/data/`: the invented demo strips and alerts.
 - `src/lib/api.ts`: answers the app's checks in the browser from the demo data.
 - `public/`: icon and footer artwork.
-
-## Still to fill in before sharing
-
-- The footer's LinkedIn, GitHub and email icons only jump back to the top of the page. Put your links in `src/site/sections/Footer.tsx`.
-- The footer's three sources are plain text, with no links.
-- The page doesn't say your role, the dates or the Tamasha Fest result yet.

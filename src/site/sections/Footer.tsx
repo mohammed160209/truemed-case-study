@@ -40,9 +40,8 @@ export function Footer() {
             </a>
             <p>A fake-medicine checker built at a hackathon, and an honest look at what it would take to work for real.</p>
             <div className="ft-social">
-              <a href="#top" aria-label="LinkedIn (link to be added)" className="ph-link"><svg viewBox="0 0 24 24"><path d="M6.5 9.5v8M6.5 6.5v.01M10.5 17.5v-4.5a3 3 0 0 1 6 0v4.5M10.5 9.5v8" /></svg></a>
-              <a href="#top" aria-label="GitHub (link to be added)" className="ph-link"><svg viewBox="0 0 24 24"><path d="M9 19c-4 1.3-4-2-6-2.5M15 21v-3.5a3 3 0 0 0-.9-2.4c3-.3 6-1.4 6-6.5a5 5 0 0 0-1.4-3.5 4.6 4.6 0 0 0-.1-3.5s-1.1-.3-3.6 1.4a12.4 12.4 0 0 0-6.5 0C6 1.3 4.9 1.6 4.9 1.6a4.6 4.6 0 0 0-.1 3.5A5 5 0 0 0 3.4 8.6c0 5.1 3 6.2 6 6.5a3 3 0 0 0-.9 2.4V21" /></svg></a>
-              <a href="#top" aria-label="Email (address to be added)" className="ph-link"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="3" /><path d="M4 7l8 6 8-6" /></svg></a>
+              <a href="https://www.linkedin.com/in/mohammed-sakar/" target="_blank" rel="me noopener" aria-label="Mohammed on LinkedIn"><svg viewBox="0 0 24 24"><path d="M6.5 9.5v8M6.5 6.5v.01M10.5 17.5v-4.5a3 3 0 0 1 6 0v4.5M10.5 9.5v8" /></svg></a>
+              <a href="https://github.com/mohammed160209" target="_blank" rel="me noopener" aria-label="Mohammed on GitHub"><svg viewBox="0 0 24 24"><path d="M9 19c-4 1.3-4-2-6-2.5M15 21v-3.5a3 3 0 0 0-.9-2.4c3-.3 6-1.4 6-6.5a5 5 0 0 0-1.4-3.5 4.6 4.6 0 0 0-.1-3.5s-1.1-.3-3.6 1.4a12.4 12.4 0 0 0-6.5 0C6 1.3 4.9 1.6 4.9 1.6a4.6 4.6 0 0 0-.1 3.5A5 5 0 0 0 3.4 8.6c0 5.1 3 6.2 6 6.5a3 3 0 0 0-.9 2.4V21" /></svg></a>
             </div>
           </div>
           {COLS.map((c) => (
