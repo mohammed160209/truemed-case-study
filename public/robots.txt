@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://truemed-case-study.vercel.app/sitemap.xml
+Sitemap: https://truemed-check.vercel.app/sitemap.xml
